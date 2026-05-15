@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirin Buribayeva | Portfolio</title>
+    <meta name="description" content="Portfolio of Shirin Buribayeva, Frontend Developer & AI Instructor">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">SB.</a>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="uz">UZ</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                </div>
+                <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
+                    <i class="theme-icon bx bx-sun"></i>
+                </button>
+                <button class="menu-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content reveal">
+                <h1><span data-i18n="hero_hi">Hi, I'm</span> <span class="gradient-text" data-i18n="hero_name">Shirin Buribayeva</span></h1>
+                <h2 class="typewriter-container">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-summary" data-i18n="hero_summary">
+                    A specialist in Generative AI, Prompt Engineering, and Frontend Development with strong hands-on experience in building AI-powered systems and modern web applications.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary-btn" data-i18n="btn_work">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn" data-i18n="btn_contact">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <div class="image-wrapper">
+                    <!-- The avatar.png is loaded here -->
+                    <img src="image.png" alt="Shirin Buribayeva" id="avatar-img" onerror="this.src='https://ui-avatars.com/api/?name=Shirin+Buribayeva&size=512&background=0D8ABC&color=fff'">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title reveal" data-i18n="about_title">About Me</h2>
+            <div class="about-container reveal">
+                <p data-i18n="about_p1">
+                    Frontend Developer with hands-on experience building responsive and user-friendly web applications. Proficient in HTML, CSS, JavaScript, TypeScript, and React. Able to translate design concepts into clean, maintainable code and collaborate effectively within a team. 
+                </p>
+                <p data-i18n="about_p2">
+                    Currently working as an AI Instructor, teaching Large Language Models (GPT-4o, Claude, Gemini) and advanced prompt engineering techniques. Experienced in creating multimodal AI solutions including text, image, and video generation, as well as automating business processes using AI and no-code tools.
+                </p>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <h2 class="section-title reveal" data-i18n="exp_title">Professional Experience</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 data-i18n="exp_ai_inst">AI Instructor & Prompt Engineering Mentor</h3>
+                        <div class="timeline-meta">Yuksalish School</div>
+                        <ul>
+                            <li data-i18n="exp_ai_desc1">Teaching Large Language Models (GPT-4o, Gemini, Claude) and prompt engineering methodologies (CoT, few-shot).</li>
+                            <li data-i18n="exp_ai_desc2">Training students in AI video generation (Runway, Pika, Luma AI).</li>
+                            <li data-i18n="exp_ai_desc3">Providing AI consulting for business automation and workflow optimization.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 data-i18n="exp_fe_dev">Frontend Developer</h3>
+                        <div class="timeline-meta">ZSM Tech | Jan 2026 – March 2026</div>
+                        <ul>
+                            <li data-i18n="exp_fe_desc1">Developed responsive and scalable web interfaces for internal and client-facing digital products.</li>
+                            <li data-i18n="exp_fe_desc2">Built reusable frontend components and optimized UI performance across multiple projects.</li>
+                            <li data-i18n="exp_fe_desc3">Collaborated with designers and backend developers to deliver production-ready web solutions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 data-i18n="exp_fe_intern">Frontend Intern</h3>
+                        <div class="timeline-meta">Guex | Jun 2025 – Dec 2025</div>
+                        <ul>
+                            <li data-i18n="exp_intern_desc1">Collaborated within a development team to build fully functional, responsive, and modern web applications using React.js.</li>
+                            <li data-i18n="exp_intern_desc2">Developed core e-commerce functionalities including product listing, category filtering, shopping cart logic, and API integration.</li>
+                            <li data-i18n="exp_intern_desc3">Contributed to real-world projects such as Geolearning, LinguaBloom, and Nordic University Code Academy platform.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 data-i18n="exp_fe_inst">Frontend Instructor</h3>
+                        <div class="timeline-meta" data-i18n="exp_inst_meta">General Secondary School No. 42 | Sep 2024 – May 2025</div>
+                        <ul>
+                            <li data-i18n="exp_inst_desc1">Taught frontend development fundamentals to 8th–11th grade students (HTML, CSS, JS, responsive design).</li>
+                            <li data-i18n="exp_inst_desc2">Prepared lesson materials and mentored students through hands-on web development projects.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title reveal" data-i18n="proj_title">Key Projects & Achievements</h2>
+            <div class="project-grid">
+                <div class="project-card glass-card reveal">
+                    <div class="project-icon"><i class='bx bx-bot'></i></div>
+                    <h3 data-i18n="proj_ai_pipe_title">AI Multimodal Content Pipeline</h3>
+                    <p data-i18n="proj_ai_pipe_desc">Developed AI-based advertising and content creation systems for retail and manufacturing businesses. Built product design, video, and animation pipelines using Midjourney, Runway, and ElevenLabs.</p>
+                </div>
+                
+                <div class="project-card glass-card reveal">
+                    <div class="project-icon"><i class='bx bx-bolt-circle'></i></div>
+                    <h3 data-i18n="proj_ai_auto_title">AI Automation Systems</h3>
+                    <p data-i18n="proj_ai_auto_desc">Created no-code automation systems using Zapier, Make, and Notion AI for business workflows, content generation, and productivity optimization.</p>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-icon"><i class='bx bx-message-square-dots'></i></div>
+                    <h3 data-i18n="proj_gemini_title">Gemini Gems & Custom GPTs</h3>
+                    <p data-i18n="proj_gemini_desc">Developed AI agents and chatbot systems for sales, education, and customer support automation.</p>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-icon"><i class='bx bx-video'></i></div>
+                    <h3 data-i18n="proj_video_title">AI Video & Digital Storytelling</h3>
+                    <p data-i18n="proj_video_desc">Produced AI-generated videos and animations with a strong focus on character consistency and brand storytelling.</p>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-icon"><i class='bx bx-globe'></i></div>
+                    <h3 data-i18n="proj_web_title">Web Platforms</h3>
+                    <p data-i18n="proj_web_desc">Contributed to full-scale educational platforms and web applications. Check them out:</p>
+                    <div class="project-links">
+                        <a href="https://www.geolearning.uz" target="_blank" rel="noopener noreferrer">geolearning.uz</a>
+                        <a href="https://www.linguabloom.uz" target="_blank" rel="noopener noreferrer">linguabloom.uz</a>
+                        <a href="https://www.codeacademy.nordicuniversity.org" target="_blank" rel="noopener noreferrer">Nordic Code Academy</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2 class="section-title reveal" data-i18n="skills_title">Technical Skills</h2>
+            <div class="skills-container reveal">
+                <div class="skill-category glass-card">
+                    <h3 data-i18n="skills_fe">Frontend Development</h3>
+                    <div class="skill-tags">
+                        <span>React.js</span>
+                        <span>Next.js</span>
+                        <span>JavaScript (ES6+)</span>
+                        <span>TypeScript</span>
+                        <span>HTML5 / CSS3</span>
+                        <span>Tailwind CSS</span>
+                        <span>Redux</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category glass-card">
+                    <h3 data-i18n="skills_ai">Prompt Engineering & AI Tools</h3>
+                    <div class="skill-tags">
+                        <span>GPT-4o</span>
+                        <span>Claude 3.5</span>
+                        <span>Gemini 1.5 Pro</span>
+                        <span>Midjourney v6</span>
+                        <span>Runway Gen-3</span>
+                        <span>Chain-of-Thought</span>
+                        <span>Few-shot Prompting</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <h3 data-i18n="skills_tools">Automation & Development Tools</h3>
+                    <div class="skill-tags">
+                        <span>Zapier</span>
+                        <span>Make (Integromat)</span>
+                        <span>Git & GitHub</span>
+                        <span>Vercel / Netlify</span>
+                        <span>Notion AI</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education">
+            <h2 class="section-title reveal" data-i18n="edu_title">Education</h2>
+            <div class="education-grid">
+                <div class="edu-card glass-card reveal">
+                    <h3 data-i18n="edu_fe_prog">Frontend Development Program</h3>
+                    <h4 data-i18n="edu_najot">Najot Ta’lim, Tashkent | 2023 - 2025</h4>
+                    <p data-i18n="edu_fe_desc">Comprehensive program covering React, Redux, Next.js, and TypeScript.</p>
+                </div>
+                <div class="edu-card glass-card reveal">
+                    <h3 data-i18n="edu_prompt_prog">Prompt Engineering Specialization</h3>
+                    <h4 data-i18n="edu_najot2">Najot Ta’lim</h4>
+                    <p data-i18n="edu_prompt_desc">LLM management, API integration, and advanced prompt engineering methodologies.</p>
+                </div>
+                <div class="edu-card glass-card reveal">
+                    <h3 data-i18n="edu_ai_prog">Artificial Intelligence Training</h3>
+                    <h4 data-i18n="edu_itpark">IT Park Uzbekistan</h4>
+                    <p data-i18n="edu_ai_desc">Generative AI, Machine Learning fundamentals, and hands-on AI automation projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title reveal" data-i18n="contact_title">Get In Touch</h2>
+            <div class="contact-container glass-card reveal">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bx-envelope'></i></span>
+                        <a href="mailto:boriboyevashirin8@gmail.com">boriboyevashirin8@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bx-phone'></i></span>
+                        <a href="tel:+998939850720">+998 93 985 07 20</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bx-map'></i></span>
+                        <span>Tashkent, Uzbekistan</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bxl-telegram'></i></span>
+                        <a href="https://t.me/BuribayevaIT" target="_blank">@BuribayevaIT</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bxl-linkedin'></i></span>
+                        <a href="https://www.linkedin.com/in/shirin-bo-riboyeva-b131ab397/" target="_blank">LinkedIn</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class='bx bxl-github'></i></span>
+                        <a href="https://github.com/boriboyevashirin8-bot" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_text">&copy; 2026 Shirin Buribayeva. Built with creativity and AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
